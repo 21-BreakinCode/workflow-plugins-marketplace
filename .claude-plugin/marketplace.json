@@ -1,0 +1,33 @@
+{
+  "name": "workflow-plugins-marketplace",
+  "owner": {
+    "name": "21-BreakinCode",
+    "email": ""
+  },
+  "metadata": {
+    "description": "Knowledge management and workflow automation plugins for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "autoimprove-agents",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/21-BreakinCode/autoimprove-agents.git"
+      },
+      "description": "Modular CLAUDE.md + project/cross-project KB + self-improvement loop for agents",
+      "version": "1.0.0",
+      "strict": true
+    },
+    {
+      "name": "zettelkasten-capture",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/21-BreakinCode/zettelkasten-capture.git"
+      },
+      "description": "Transform Claude session output into structured Obsidian Zettelkasten draft notes with excalidraw stubs",
+      "version": "1.0.0",
+      "strict": true
+    }
+  ]
+}
