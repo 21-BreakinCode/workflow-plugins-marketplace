@@ -56,6 +56,30 @@ Add this marketplace to Claude Code:
 
 ---
 
+### session-learner
+
+**Description:** Session memory persistence, git-aware context injection, strategic compact suggestions, and /take-away reflections.
+
+**Install:**
+```bash
+/plugin install session-learner@workflow-plugins-marketplace
+```
+
+**What you get:**
+- Automatic session memory saved to `~/.claude/sessions/`
+- Git-aware context injection (detects codebase changes between sessions)
+- Strategic `/compact` suggestions after configurable tool-call threshold
+- Pre-compact annotation of session files
+- `/session-learner:take-away` — reflect on session learnings and Zettelkasten card suggestions
+
+**Configuration:** Set `CLAUDE_SESSION_LEARNER_GIT_MODE`, `CLAUDE_SESSION_LEARNER_COMPACT_THRESHOLD`, `CLAUDE_SESSION_LEARNER_MAX_AGE_DAYS` in `~/.zshrc`
+
+**Optional dependency:** `jq` (for full transcript parsing)
+
+**Repository:** https://github.com/21-BreakinCode/session-learner
+
+---
+
 ## Marketplace Structure
 
 ```

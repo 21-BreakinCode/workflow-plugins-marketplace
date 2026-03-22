@@ -28,6 +28,16 @@
       "description": "Transform Claude session output into structured Obsidian Zettelkasten draft notes with excalidraw stubs",
       "version": "1.0.0",
       "strict": true
+    },
+    {
+      "name": "session-learner",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/21-BreakinCode/session-learner.git"
+      },
+      "description": "Session memory persistence, git-aware context injection, compact suggestions, and take-away reflections",
+      "version": "1.0.0",
+      "strict": true
     }
   ]
 }
