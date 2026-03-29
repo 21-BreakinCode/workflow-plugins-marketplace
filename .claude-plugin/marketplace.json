@@ -38,6 +38,16 @@
       "description": "Session memory persistence, git-aware context injection, compact suggestions, and take-away reflections",
       "version": "1.0.0",
       "strict": true
+    },
+    {
+      "name": "data-analysis",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/21-BreakinCode/data-analysis.git"
+      },
+      "description": "Structured data analysis using DuckDB and Six Thinking Hats with business-context playbooks and FACT/ASSUME methodology",
+      "version": "0.1.0",
+      "strict": true
     }
   ]
 }
