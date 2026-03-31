@@ -46,7 +46,7 @@
         "url": "https://github.com/21-BreakinCode/data-analysis.git"
       },
       "description": "Structured data analysis using DuckDB and Six Thinking Hats with business-context playbooks and FACT/ASSUME methodology",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "strict": true
     }
   ]
