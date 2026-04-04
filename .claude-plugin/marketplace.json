@@ -48,6 +48,16 @@
       "description": "Structured data analysis using DuckDB and Six Thinking Hats with business-context playbooks and FACT/ASSUME methodology",
       "version": "0.2.0",
       "strict": true
+    },
+    {
+      "name": "autoresearch",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/21-BreakinCode/autoresearch.git"
+      },
+      "description": "Iterative improvement loop with eval-driven keep/discard and live HTML dashboard, inspired by karpathy/autoresearch",
+      "version": "0.1.0",
+      "strict": true
     }
   ]
 }

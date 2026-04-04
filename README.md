@@ -80,6 +80,46 @@ Add this marketplace to Claude Code:
 
 ---
 
+### data-analysis
+
+**Description:** Structured data analysis using DuckDB and Six Thinking Hats with business-context playbooks and FACT/ASSUME methodology.
+
+**Install:**
+```bash
+/plugin install data-analysis@workflow-plugins-marketplace
+```
+
+**What you get:**
+- Six Thinking Hats analysis methodology (Blue → White → Red → Black → Yellow → Green)
+- DuckDB-powered queries for CSV, Parquet, and JSON datasets
+- Business-context playbooks for domain-specific analysis
+- FACT/ASSUME structured output for clarity
+
+**Repository:** https://github.com/21-BreakinCode/data-analysis
+
+---
+
+### autoresearch
+
+**Description:** Iterative improvement loop with eval-driven keep/discard and live HTML dashboard, inspired by [karpathy/autoresearch](https://github.com/karpathy/autoresearch).
+
+**Install:**
+```bash
+/plugin install autoresearch@workflow-plugins-marketplace
+```
+
+**What you get:**
+- `/autoresearch:improve` — iteratively improve any artifact (code, prompts, docs) with autonomous edit-eval-keep/discard loop
+- Shell command evals, LLM-as-judge scoring, or composite (both)
+- Auto-refreshing HTML dashboard with Chart.js score visualization
+- Git-backed experiment history (kept changes committed, discarded changes reverted)
+- On-demand web research via defuddle when the agent needs external knowledge
+- Configurable stopping conditions (iteration limit, convergence detection, metric thresholds)
+
+**Repository:** https://github.com/21-BreakinCode/autoresearch
+
+---
+
 ## Marketplace Structure
 
 ```
