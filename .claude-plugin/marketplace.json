@@ -58,6 +58,16 @@
       "description": "Iterative improvement loop with eval-driven keep/discard and live HTML dashboard, inspired by karpathy/autoresearch",
       "version": "0.1.0",
       "strict": true
+    },
+    {
+      "name": "remotion-maker",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/21-BreakinCode/remotion-maker.git"
+      },
+      "description": "Generate Remotion videos with consistent style, media sourcing, and multi-tier verification",
+      "version": "0.1.0",
+      "strict": true
     }
   ]
 }
