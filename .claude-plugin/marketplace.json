@@ -35,8 +35,8 @@
         "source": "url",
         "url": "https://github.com/21-BreakinCode/session-learner.git"
       },
-      "description": "Session memory persistence, git-aware context injection, compact suggestions, and take-away reflections",
-      "version": "1.0.0",
+      "description": "Session memory persistence, git-aware context, compact suggestions, take-away reflections, and /digest for files/URLs → Zettelkasten cards",
+      "version": "1.1.0",
       "strict": true
     },
     {
