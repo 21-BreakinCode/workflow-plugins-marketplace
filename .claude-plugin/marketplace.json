@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Knowledge management and workflow automation plugins for Claude Code",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
@@ -37,16 +37,6 @@
       },
       "description": "Session memory persistence, git-aware context, compact suggestions, take-away reflections, and /digest for files/URLs → Zettelkasten cards",
       "version": "1.1.0",
-      "strict": true
-    },
-    {
-      "name": "data-analysis",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/21-BreakinCode/data-analysis.git"
-      },
-      "description": "Structured data analysis using DuckDB and Six Thinking Hats with business-context playbooks and FACT/ASSUME methodology",
-      "version": "0.2.0",
       "strict": true
     },
     {
