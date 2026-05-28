@@ -5,15 +5,16 @@
     "email": ""
   },
   "metadata": {
-    "description": "Knowledge management and workflow automation plugins for Claude Code",
-    "version": "1.1.0"
+    "description": "DEPRECATED — moved to 21-BreakinCode/cc-plugins. This marketplace now proxies to the cc-plugins monorepo via git-subdir sources.",
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "autoimprove-agents",
       "source": {
-        "source": "url",
-        "url": "https://github.com/21-BreakinCode/autoimprove-agents.git"
+        "source": "git-subdir",
+        "url": "https://github.com/21-BreakinCode/cc-plugins.git",
+        "path": "autoimprove-agents"
       },
       "description": "Modular CLAUDE.md + project/cross-project KB + self-improvement loop for agents",
       "version": "1.0.0",
@@ -22,8 +23,9 @@
     {
       "name": "zettelkasten-capture",
       "source": {
-        "source": "url",
-        "url": "https://github.com/21-BreakinCode/zettelkasten-capture.git"
+        "source": "git-subdir",
+        "url": "https://github.com/21-BreakinCode/cc-plugins.git",
+        "path": "zettelkasten-capture"
       },
       "description": "Transform Claude session output into structured Obsidian Zettelkasten draft notes with excalidraw stubs",
       "version": "1.0.0",
@@ -32,8 +34,9 @@
     {
       "name": "session-learner",
       "source": {
-        "source": "url",
-        "url": "https://github.com/21-BreakinCode/session-learner.git"
+        "source": "git-subdir",
+        "url": "https://github.com/21-BreakinCode/cc-plugins.git",
+        "path": "session-learner"
       },
       "description": "Session memory persistence, git-aware context, compact suggestions, take-away reflections, and /digest for files/URLs → Zettelkasten cards",
       "version": "1.1.0",
@@ -42,8 +45,9 @@
     {
       "name": "autoresearch",
       "source": {
-        "source": "url",
-        "url": "https://github.com/21-BreakinCode/autoresearch.git"
+        "source": "git-subdir",
+        "url": "https://github.com/21-BreakinCode/cc-plugins.git",
+        "path": "autoresearch"
       },
       "description": "Iterative improvement loop with eval-driven keep/discard and live HTML dashboard, inspired by karpathy/autoresearch",
       "version": "1.1.0",
@@ -52,8 +56,9 @@
     {
       "name": "remotion-maker",
       "source": {
-        "source": "url",
-        "url": "https://github.com/21-BreakinCode/remotion-maker.git"
+        "source": "git-subdir",
+        "url": "https://github.com/21-BreakinCode/cc-plugins.git",
+        "path": "remotion-maker"
       },
       "description": "Generate Remotion videos with consistent style, media sourcing, and multi-tier verification",
       "version": "0.1.0",
